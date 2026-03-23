@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>妊活スタートガイド 2026</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --pink:#D4537E;--pink-lt:#FBEAF0;--pink-dk:#993556;--pink-bd:#F4C0D1;
+  --blue:#378ADD;--blue-lt:#E6F1FB;--blue-dk:#185FA5;--blue-bd:#B5D4F4;
+  --green:#639922;--green-lt:#EAF3DE;--green-dk:#3B6D11;--green-bd:#C0DD97;
+  --amber:#EF9F27;--amber-lt:#FAEEDA;--amber-dk:#854F0B;--amber-bd:#FAC775;
+  --purple:#7B5EA7;--purple-lt:#F3EFFA;--purple-dk:#5A3E85;--purple-bd:#C9B8E8;
+  --ink:#1a1a18;--ink2:#3d3c39;--ink3:#5f5e5a;--ink4:#888780;
+  --border:#e0ddd5;--border2:#d3d1c7;--bg:#F7F6F2;--white:#fff;
+  --r:14px;--rs:10px;
+}
+body{font-family:"Hiragino Kaku Gothic ProN","Hiragino Sans","Noto Sans JP",sans-serif;background:var(--bg);color:var(--ink);font-size:14px;line-height:1.65}
+
+/* ── PROGRESS BAR ── */
+#pbar{position:fixed;top:0;left:0;height:3px;width:0%;background:linear-gradient(90deg,var(--amber),var(--pink));z-index:300;pointer-events:none;transition:width .08s linear}
+
+/* ── NAV ── */
+#nav{position:sticky;top:3px;z-index:99;background:rgba(247,246,242,.95);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid var(--border);display:flex;align-items:center;gap:0;overflow-x:auto;scrollbar-width:none;padding:0 20px}
+#nav::-webkit-scrollbar{display:none}
+.nb{font-size:12px;padding:11px 13px;border:none;background:transparent;color:var(--ink4);cursor:pointer;white-space:nowrap;font-family:inherit;font-weight:500;border-bottom:2px solid transparent;transition:color .2s,border-color .2s;flex-shrink:0}
+.nb:hover{color:var(--ink)}
+.nb.on{color:var(--pink-dk);border-bottom-color:var(--pink)}
+
+/* ── HERO ── */
+.hero{background:linear-gradient(150deg,#17171580 0%,#0d0d0c 100%);color:#fff;padding:48px 32px 0;position:relative;overflow:hidden;animation:fadeDown .65s ease forwards}
+.hero::after{content:'';position:absolute;inset:0;background:radial-gradient(ellipse at 90% 60%,rgba(212,83,126,.28) 0%,transparent 55%);pointer-events:none}
+.hero-label{font-size:10px;letter-spacing:.18em;color:rgba(255,255,255,.45);font-weight:700;text-transform:uppercase;margin-bottom:10px}
+.hero h1{font-size:26px;font-weight:800;line-height:1.2;margin-bottom:8px;letter-spacing:-.01em}
+.hero h1 em{color:var(--pink);font-style:normal}
+.hero-desc{font-size:13px;color:rgba(255,255,255,.6);line-height:1.75;max-width:500px;margin-bottom:20px}
+.hero-pills{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:28px}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:11px;font-weight:600;padding:5px 13px;border-radius:100px;border:1px solid rgba(255,255,255,.14);color:rgba(255,255,255,.8);background:rgba(255,255,255,.08)}
+.pill-accent{background:rgba(212,83,126,.22);border-color:rgba(212,83,126,.45);color:#f5b0c8}
+
+/* ── NOW BOX ── */
+.now-box{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.12);border-radius:var(--r) var(--r) 0 0;padding:18px 20px;margin:0 -32px;position:relative;z-index:1}
+.now-box-ttl{font-size:10px;font-weight:800;letter-spacing:.14em;color:var(--amber);margin-bottom:11px;text-transform:uppercase}
+.now-items{display:flex;flex-direction:column;gap:9px}
+.now-item{display:flex;align-items:flex-start;gap:9px;font-size:12.5px;line-height:1.55;color:rgba(255,255,255,.82)}
+.now-n{width:20px;height:20px;border-radius:50%;background:var(--amber);color:#fff;font-size:10px;font-weight:800;display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:1px}
+
+/* ── SECTION WRAPPER ── */
+.sec{padding:28px 24px;border-bottom:1px solid var(--border)}
+.sec:last-of-type{border-bottom:none}
+.sec-head{display:flex;align-items:center;gap:11px;margin-bottom:20px}
+.sec-ic{width:34px;height:34px;border-radius:9px;display:flex;align-items:center;justify-content:center;font-size:16px;flex-shrink:0}
+.ic-amber{background:var(--amber-lt)} .ic-blue{background:var(--blue-lt)} .ic-pink{background:var(--pink-lt)} .ic-green{background:var(--green-lt)} .ic-purple{background:var(--purple-lt)}
+.sec-ttl{font-size:16px;font-weight:800;color:var(--ink);line-height:1.2}
+.sec-ttl small{display:block;font-size:10px;font-weight:600;color:var(--ink4);margin-top:2px;letter-spacing:.08em;text-transform:uppercase}
+
+/* ── TIMELINE ── */
+.tl{display:flex;flex-direction:column}
+.tl-row{display:grid;grid-template-columns:88px 24px 1fr;gap:0 10px;align-items:stretch}
+.tl-mc{padding-top:16px;text-align:right}
+.tl-ph{font-size:9px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--ink4);line-height:1;margin-bottom:3px}
+.tl-mo{font-size:13px;font-weight:800;color:var(--ink2);line-height:1.2}
+.tl-sp{display:flex;flex-direction:column;align-items:center}
+.tl-dot{width:15px;height:15px;border-radius:50%;flex-shrink:0;margin-top:14px;border:3px solid var(--bg);z-index:1}
+.tl-ln{flex:1;width:2px;background:var(--border2);margin:0 auto}
+.tl-row:last-child .tl-ln{background:transparent}
+.tl-card{margin:10px 0 14px;border-radius:var(--r);border:1px solid var(--border);padding:13px 15px;background:var(--white)}
+.tl-ph-lbl{font-size:9px;font-weight:800;letter-spacing:.1em;text-transform:uppercase;margin-bottom:4px}
+.tl-ttl{font-size:14px;font-weight:800;color:var(--ink);margin-bottom:5px;line-height:1.3}
+.tl-txt{font-size:12px;color:var(--ink3);line-height:1.72}
+.tags{display:flex;flex-wrap:wrap;gap:5px;margin-top:9px}
+.tag{font-size:11px;padding:3px 9px;border-radius:9px;border:1px solid var(--border2);color:var(--ink3);background:var(--bg);font-weight:500}
+.tag-w{background:var(--amber-lt);color:var(--amber-dk);border-color:var(--amber-bd)}
+.tag-i{background:var(--blue-lt);color:var(--blue-dk);border-color:var(--blue-bd)}
+.tag-o{background:var(--green-lt);color:var(--green-dk);border-color:var(--green-bd)}
+.tag-k{background:var(--pink-lt);color:var(--pink-dk);border-color:var(--pink-bd)}
+.tag-p{background:var(--purple-lt);color:var(--purple-dk);border-color:var(--purple-bd)}
+
+.dot-prep{background:var(--amber)} .dot-go{background:var(--green)} .dot-hosp{background:var(--blue)} .dot-step{background:var(--pink)}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(239,159,39,.5)}70%{box-shadow:0 0 0 8px rgba(239,159,39,0)}100%{box-shadow:0 0 0 0 rgba(239,159,39,0)}}
+.tl-dot.now{animation:pulse 1.8s ease-out infinite}
+
+/* ── WHO BADGE ── */
+.who-row{display:flex;flex-wrap:wrap;gap:5px;margin-top:8px}
+.who{font-size:10px;padding:2px 8px;border-radius:20px;font-weight:700}
+.who-f{background:var(--pink-lt);color:var(--pink-dk)}
+.who-m{background:var(--blue-lt);color:var(--blue-dk)}
+.who-b{background:var(--green-lt);color:var(--green-dk)}
+
+/* ── 2-COL DETAIL ── */
+.detail-cols{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:12px}
+@media(max-width:640px){.detail-cols{grid-template-columns:1fr}}
+.detail-card{border-radius:var(--rs);border:1px solid var(--border);padding:12px 14px;background:var(--white)}
+.dc-head{font-size:11px;font-weight:800;letter-spacing:.06em;margin-bottom:8px;padding-bottom:7px;border-bottom:1px solid var(--border);display:flex;align-items:center;gap:6px}
+.dc-items{display:flex;flex-direction:column;gap:5px}
+.dc-item{font-size:12px;color:var(--ink3);line-height:1.55;display:flex;align-items:flex-start;gap:6px}
+.dc-item::before{content:'•';color:var(--border2);flex-shrink:0;margin-top:1px}
+
+/* ── HOSPITAL GRID ── */
+.hosp-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:640px){.hosp-grid{grid-template-columns:1fr}}
+.hc{border-radius:var(--r);border:1px solid var(--border);padding:13px 14px;background:var(--white);display:flex;flex-direction:column;gap:5px}
+.hc-badge{display:inline-flex;align-items:center;font-size:10px;font-weight:800;padding:3px 9px;border-radius:20px;align-self:flex-start;letter-spacing:.04em}
+.bg-amber{background:var(--amber-lt);color:var(--amber-dk)} .bg-blue{background:var(--blue-lt);color:var(--blue-dk)} .bg-pink{background:var(--pink-lt);color:var(--pink-dk)}
+.hc-ttl{font-size:13px;font-weight:700;color:var(--ink)}
+.hc-txt{font-size:11px;color:var(--ink3);line-height:1.65;flex:1}
+.hc-cost{font-size:12px;font-weight:700;padding-top:8px;margin-top:4px;border-top:1px solid var(--border);color:var(--ink2)}
+
+/* ── CYCLE ── */
+.cycle-box{border-radius:var(--r);border:1px solid var(--border);padding:18px;background:var(--white)}
+.legend{display:flex;gap:14px;flex-wrap:wrap;margin-bottom:12px}
+.lg{display:flex;align-items:center;gap:5px;font-size:11px;color:var(--ink3)}
+.ld{width:11px;height:11px;border-radius:3px;flex-shrink:0}
+.cgrid{display:grid;grid-template-columns:repeat(14,1fr);gap:3px;margin-bottom:11px}
+.cd{border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:5px 2px;cursor:default;transition:transform .13s}
+.cd:hover{transform:scale(1.15);z-index:2}
+.cd-n{font-size:11px;font-weight:700} .cd-l{font-size:9px;margin-top:1px;line-height:1}
+.dn{background:var(--bg);color:var(--ink4)} .dm{background:var(--pink-lt);color:var(--pink-dk)} .df{background:var(--blue-lt);color:var(--blue-dk)} .do{background:var(--pink);color:#fff}
+.timing-note{background:var(--pink-lt);border-left:3px solid var(--pink);border-radius:0 var(--rs) var(--rs) 0;padding:10px 13px;font-size:12px;color:var(--ink3);line-height:1.72;margin-bottom:14px}
+.timing-note strong{color:var(--pink-dk)}
+.method-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:640px){.method-grid{grid-template-columns:1fr}}
+.mc{border-radius:var(--rs);background:var(--bg);padding:12px 13px;border:1px solid var(--border)}
+.mc-head{display:flex;justify-content:space-between;align-items:flex-start;gap:8px;margin-bottom:6px}
+.mc-name{font-size:12px;font-weight:700;color:var(--ink);line-height:1.3}
+.mc-cost{font-size:10px;font-weight:700;padding:2px 7px;border-radius:20px;white-space:nowrap;flex-shrink:0;margin-top:1px}
+.mc-txt{font-size:11px;color:var(--ink3);line-height:1.65}
+
+/* ── COST ── */
+.cost-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:640px){.cost-grid{grid-template-columns:1fr}}
+.cc{border-radius:var(--r);border:1px solid var(--border);background:var(--white);overflow:hidden}
+.cc-head{padding:11px 15px 9px;border-bottom:1px solid var(--border);font-size:11px;font-weight:800}
+.cc-head span{font-size:10px;font-weight:500;color:var(--ink4);display:block;margin-top:1px}
+.cc-rows{padding:4px 0}
+.cr{display:flex;justify-content:space-between;align-items:baseline;padding:6px 15px;gap:8px}
+.cr+.cr{border-top:1px solid var(--bg)}
+.cr-lbl{font-size:11px;color:var(--ink3)} .cr-val{font-size:11px;font-weight:700;color:var(--ink2);white-space:nowrap}
+.cost-total{display:flex;align-items:center;justify-content:space-between;background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:13px 18px;margin-top:11px}
+.ct-lbl{font-size:13px;color:var(--ink3)} .ct-lbl small{font-size:11px;color:var(--ink4);display:block;margin-top:2px}
+.ct-num{font-size:24px;font-weight:900;color:var(--ink);letter-spacing:-.02em} .ct-num span{font-size:13px;font-weight:600;color:var(--ink3);margin-left:1px}
+.subsidy-box{background:var(--green-lt);border:1px solid var(--green-bd);border-radius:var(--r);padding:12px 15px;margin-top:11px;font-size:12px;color:var(--green-dk);line-height:1.8}
+.subsidy-box strong{font-weight:700}
+
+/* ── LIFESTYLE (NEW) ── */
+.ls-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+@media(max-width:640px){.ls-grid{grid-template-columns:1fr}}
+.ls-card{border-radius:var(--r);border:1px solid var(--border);background:var(--white);overflow:hidden}
+.ls-head{padding:10px 14px 9px;border-bottom:1px solid var(--border);font-size:11px;font-weight:800;display:flex;align-items:center;gap:6px}
+.ls-body{padding:8px 0}
+.ls-item{display:flex;align-items:flex-start;gap:8px;padding:6px 14px;font-size:12px;color:var(--ink3);line-height:1.55}
+.ls-item+.ls-item{border-top:1px solid var(--bg)}
+.ls-dot{width:6px;height:6px;border-radius:50%;flex-shrink:0;margin-top:5px}
+.ls-dot-g{background:var(--green)} .ls-dot-r{background:var(--pink)} .ls-dot-a{background:var(--amber)} .ls-dot-b{background:var(--blue)}
+.ls-item em{font-style:normal;font-weight:700;color:var(--ink2)}
+
+/* ── CHECKLIST ── */
+#cprog{display:flex;align-items:center;gap:10px;font-size:12px;color:var(--ink3);margin-bottom:12px;background:var(--white);border:1px solid var(--border);border-radius:var(--r);padding:10px 16px}
+#cprog-txt{white-space:nowrap;font-weight:700}
+#cbar-wrap{flex:1;height:5px;background:var(--border);border-radius:3px}
+#cbar{height:100%;background:var(--green);border-radius:3px;width:0%;transition:width .3s ease}
+#cprog.done #cbar{background:var(--pink)}
+#cprog.done #cprog-txt{color:var(--pink-dk)}
+.cl-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+@media(max-width:640px){.cl-grid{grid-template-columns:1fr}}
+.cl-grp{border-radius:var(--r);border:1px solid var(--border);background:var(--white);overflow:hidden}
+.cl-hd{padding:9px 13px 8px;border-bottom:1px solid var(--border);font-size:11px;font-weight:800;letter-spacing:.04em}
+.ci{display:flex;align-items:flex-start;gap:8px;padding:7px 13px;cursor:pointer;border-bottom:1px solid var(--bg);transition:background .1s}
+.ci:last-child{border-bottom:none}
+.ci:hover{background:var(--bg)}
+.cb{width:16px;height:16px;border-radius:4px;border:1.5px solid var(--border2);flex-shrink:0;margin-top:2px;display:flex;align-items:center;justify-content:center;transition:all .15s;background:var(--white)}
+.cb.done{background:var(--green);border-color:var(--green)}
+.ck{display:none}
+.cb.done .ck{display:block}
+.ct{font-size:12px;color:var(--ink);line-height:1.5}
+.ct.done{color:var(--ink4);text-decoration:line-through}
+.cw{font-size:10px;margin-top:1px;font-weight:600}
+.cw-f{color:var(--pink-dk)} .cw-m{color:var(--blue-dk)} .cw-b{color:var(--ink4)}
+
+/* ── TOOLTIP ── */
+#tip{position:fixed;pointer-events:none;background:rgba(26,26,24,.9);color:#fff;font-size:11px;padding:5px 10px;border-radius:6px;white-space:nowrap;opacity:0;transition:opacity .13s;z-index:400;font-family:inherit}
+
+/* ── FOOTER ── */
+.footer{font-size:11px;color:var(--ink4);text-align:center;padding:24px;border-top:1px solid var(--border);line-height:1.9}
+
+/* ── SHIMMER / ANIMATIONS ── */
+@keyframes fadeDown{from{opacity:0;transform:translateY(-10px)}to{opacity:1;transform:none}}
+@keyframes shimmer{from{background-position:-200% center}to{background-position:200% center}}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .48s ease calc(var(--k,0)*55ms),transform .48s ease calc(var(--k,0)*55ms)}
+.reveal.vis{opacity:1;transform:none}
+.cr-val.shimmer{background:linear-gradient(90deg,var(--ink2) 40%,var(--pink) 50%,var(--ink2) 60%);background-size:200% auto;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;animation:shimmer .9s ease forwards}
+@media(prefers-reduced-motion:reduce){
+  .reveal{opacity:1;transform:none;transition:none}
+  .hero{animation:none}
+  .tl-dot.now{animation:none}
+  .cr-val.shimmer{animation:none;background:none;-webkit-text-fill-color:inherit}
+  .cd{transition:none}
+  #cbar{transition:none}
+}
+@media print{
+  #pbar,#nav{display:none}
+  body{background:#fff}
+  .hero{background:#111 !important;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .reveal{opacity:1 !important;transform:none !important}
+  .sec{page-break-inside:avoid}
+}
+</style>
+</head>
+<body>
+<div id="pbar"></div>
+<div style="max-width:900px;margin:0 auto;display:flex;flex-direction:column">
+
+<!-- NAV -->
+<nav id="nav">
+  <button class="nb" data-t="s1">📅 スケジュール</button>
+  <button class="nb" data-t="s2">🏥 病院・検査</button>
+  <button class="nb" data-t="s3">🌸 排卵日</button>
+  <button class="nb" data-t="s4">💰 費用</button>
+  <button class="nb" data-t="s5">🌿 生活改善</button>
+  <button class="nb" data-t="s6">✅ チェック</button>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-label">Fertility Start Guide 2026</div>
+  <h1>妊活<em>完全ロードマップ</em> 2026</h1>
+  <p class="hero-desc">スケジュール・病院・排卵日・費用・生活改善をすべて1枚にまとめたガイドです。</p>
+  <div class="hero-pills">
+    <div class="pill">👩 女性 31歳</div>
+    <div class="pill">👨 男性 36歳</div>
+    <div class="pill">💴 540万 + 820万</div>
+    <div class="pill">💍 婚姻 2026/1/5</div>
+    <div class="pill pill-accent">🌸 ピル中止 → 妊活スタート 2026年4月</div>
+  </div>
+  <div class="now-box">
+    <div class="now-box-ttl">⚡ 今すぐやること — TOP 3</div>
+    <div class="now-items">
+      <div class="now-item"><div class="now-n">1</div><span>ピル中止タイミングをかかりつけ医に相談（最後のシートを飲み切ってから中止）</span></div>
+      <div class="now-item"><div class="now-n">2</div><span>葉酸サプリ 400μg/日 を今日から開始（女性）・亜鉛サプリを今日から開始（男性）</span></div>
+      <div class="now-item"><div class="now-n">3</div><span>婦人体温計を購入して明日の朝から基礎体温の記録を開始する</span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ① TIMELINE -->
+<div class="sec" id="s1">
+  <div class="sec-head">
+    <div class="sec-ic ic-amber">📅</div>
+    <div class="sec-ttl">スケジュール<small>TIMELINE — 月ごとにやること</small></div>
+  </div>
+  <div class="tl">
+
+    <!-- 3月（今月中） -->
+    <div class="tl-row">
+      <div class="tl-mc"><div class="tl-ph">NOW</div><div class="tl-mo">3月<br><span style="font-size:10px;color:var(--ink4)">今月中</span></div></div>
+      <div class="tl-sp"><div class="tl-dot dot-prep now"></div><div class="tl-ln"></div></div>
+      <div class="tl-card reveal">
+        <div class="tl-ph-lbl" style="color:var(--amber-dk)">PHASE 1 — 準備</div>
+        <div class="tl-ttl">土台づくり月間：今月中にすべて着手</div>
+        <div class="tl-txt">ピル中止のタイミングをかかりつけ医に確認（最後のシートを飲み切ってから中止）。葉酸サプリは今日から開始。基礎体温計を購入して翌朝から記録スタート。風疹抗体検査・歯科検診も今月中に完了させる。</div>
+        <div class="detail-cols">
+          <div class="detail-card">
+            <div class="dc-head" style="color:var(--pink-dk)">👩 女性 — 3月中にやること</div>
+            <div class="dc-items">
+              <div class="dc-item">かかりつけ医にピル中止タイミングを相談（最重要）</div>
+              <div class="dc-item">葉酸サプリ 400μg/日 を今日から開始</div>
+              <div class="dc-item">婦人体温計を購入・翌朝から基礎体温記録を開始</div>
+              <div class="dc-item">産婦人科をリサーチ（AMH検査・タイミング指導ができる所）</div>
+              <div class="dc-item">風疹抗体検査を受ける（内科 or 産婦人科）</div>
+              <div class="dc-item">歯科検診・治療を受ける（妊娠中は制限大）</div>
+              <div class="dc-item">甲状腺（TSH）検査を受ける（不妊・流産リスクに関連）</div>
+            </div>
+          </div>
+          <div class="detail-card">
+            <div class="dc-head" style="color:var(--blue-dk)">👨 男性 — 3月中にやること</div>
+            <div class="dc-items">
+              <div class="dc-item">亜鉛 15〜30mg・CoQ10 200mg・ビタミンC/E サプリを開始</div>
+              <div class="dc-item">完全禁煙（精子 DNA 損傷・運動率低下の直接原因）</div>
+              <div class="dc-item">アルコールを週3日以内・1日2杯以内に削減</div>
+              <div class="dc-item">風疹抗体検査を受ける</div>
+              <div class="dc-item">歯科検診を受ける</div>
+              <div class="dc-item">スマホをポケット不可・サウナは週1回以内に</div>
+              <div class="dc-item">会社の不妊治療支援制度・特別休暇を確認</div>
+            </div>
+          </div>
+        </div>
+        <div class="tags" style="margin-top:10px">
+          <span class="tag tag-w">⚠ ピル中止は医師に相談してから（途中中止NG）</span>
+          <span class="tag tag-o">葉酸サプリ 今日から</span>
+          <span class="tag tag-i">風疹抗体検査（2人とも）</span>
+          <span class="tag tag-i">歯科検診（2人とも）</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4月前半 -->
+    <div class="tl-row">
+      <div class="tl-mc"><div class="tl-ph">START</div><div class="tl-mo">4月<br><span style="font-size:10px;color:var(--ink4)">前半</span></div></div>
+      <div class="tl-sp"><div class="tl-dot dot-go"></div><div class="tl-ln"></div></div>
+      <div class="tl-card reveal">
+        <div class="tl-ph-lbl" style="color:var(--green-dk)">PHASE 2 — スタート</div>
+        <div class="tl-ttl">ピル中止 → 妊活スタート宣言</div>
+        <div class="tl-txt">最後のシートを飲み切ったらピル中止。中止後に消退出血が起こり、その後自然な生理が戻るまで1〜3ヶ月かかることがある。焦らず、まずは「自分の周期を知る」ことに集中する。妊活アプリ（ルナルナ・Fincare等）をインストールして記録を一元化する。</div>
+        <div class="tags">
+          <span class="tag tag-o">毎朝 基礎体温を記録（起床直後・舌下・記録アプリ入力）</span>
+          <span class="tag">排卵検査薬を購入しておく</span>
+          <span class="tag">妊活アプリ インストール</span>
+          <span class="tag tag-o">禁煙・節酒を2人で徹底</span>
+          <span class="tag tag-i">消退出血から1ヶ月後に生理が来なければ受診</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 4月後半〜5月上旬 -->
+    <div class="tl-row">
+      <div class="tl-mc"><div class="tl-ph">CYCLE 1</div><div class="tl-mo">4月末<br>〜5月</div></div>
+      <div class="tl-sp"><div class="tl-dot dot-go"></div><div class="tl-ln"></div></div>
+      <div class="tl-card reveal">
+        <div class="tl-ph-lbl" style="color:var(--green-dk)">第1周期 — 観察期間</div>
+        <div class="tl-ttl">自然な排卵が戻るのを確認・タイミングを試みる</div>
+        <div class="tl-txt">ピル中止直後は排卵が不安定なことがある。基礎体温グラフで「低温期→高温期の二相性」が見えてきたら排卵が戻ってきたサイン。排卵検査薬（LH試薬）を生理10日目頃から使い始め、陽性が出た翌日〜翌々日にタイミングを合わせる。初回から完璧にしようとせず「周期の把握」を最優先に。</div>
+        <div class="tags">
+          <span class="tag tag-o">基礎体温グラフが二相性になるか観察</span>
+          <span class="tag">排卵検査薬を生理10日目頃から使用開始</span>
+          <span class="tag tag-i">排卵がなさそうな場合は産婦人科に相談</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 5月（ブライダルチェック） -->
+    <div class="tl-row">
+      <div class="tl-mc"><div class="tl-ph">CHECK</div><div class="tl-mo">5月<br><span style="font-size:10px;color:var(--ink4)">生理3〜5日目</span></div></div>
+      <div class="tl-sp"><div class="tl-dot dot-hosp"></div><div class="tl-ln"></div></div>
+      <div class="tl-card reveal">
+        <div class="tl-ph-lbl" style="color:var(--blue-dk)">PHASE 3 — ブライダルチェック（2人同時）</div>
+        <div class="tl-ttl">女性：生理3〜5日目に受診 ／ 男性：禁欲2〜3日後に受診</div>
+        <div class="tl-txt">女性のブライダルチェックは生理3〜5日目が最適（ホルモン値測定の好タイミング）。4月中に予約を入れておく。AMH（卵巣予備能）は今後の治療方針を決める最重要指標。男性は同時期に精液検査を受ける（禁欲2〜3日後が基準）。検査結果は2人で共有し、次のステップを医師と相談する。</div>
+        <div class="detail-cols">
+          <div class="detail-card">
+            <div class="dc-head" style="color:var(--pink-dk)">👩 女性の検査内容</div>
+            <div class="dc-items">
+              <div class="dc-item">AMH（抗ミュラー管ホルモン）— 卵巣予備能の指標</div>
+              <div class="dc-item">FSH・LH・E2 — 排卵機能の評価</div>
+              <div class="dc-item">甲状腺（TSH・FT4）— 不妊・流産と関連</div>
+              <div class="dc-item">感染症（梅毒・HIV・B型・C型肝炎・クラミジア）</div>
+              <div class="dc-item">子宮頸がん検診（2年以内に受けていなければ）</div>
+              <div class="dc-item">超音波検査（子宮・卵巣の形態確認）</div>
+            </div>
+          </div>
+          <div class="detail-card">
+            <div class="dc-head" style="color:var(--blue-dk)">👨 男性の検査内容</div>
+            <div class="dc-items">
+              <div class="dc-item">精液検査 — 精子数・運動率・奇形率・濃度</div>
+              <div class="dc-item">感染症（梅毒・HIV・B型・C型肝炎・クラミジア）</div>
+              <div class="dc-item">精子奇形率が高い／運動率低下 → 泌尿器科専門外来へ</div>
+              <div class="dc-item">精索静脈瘤は手術で改善できることがある</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 6月（卵管造影・タイミング指導） -->
+    <div class="tl-row">
+      <div class="tl-mc"><div class="tl-ph">CLINIC</div><div class="tl-mo">6月<br><span style="font-size:10px;color:var(--ink4)">生理後5〜10日目</span></div></div>
+      <div class="tl-sp"><div class="tl-dot dot-hosp"></div><div class="tl-ln"></div></div>
+      <div class="tl-card reveal">
+        <div class="tl-ph-lbl" style="color:var(--blue-dk)">PHASE 4 — 卵管造影検査 ＋ タイミング指導開始</div>
+        <div class="tl-ttl">卵管造影検査（HSG）を受ける ＋ 超音波タイミング指導を始める</div>
+        <div class="tl-txt">卵管造影検査（HSG）は生理終了後5〜10日目に予約。卵管の通過性を確認でき、「通気効果」により検査後3〜6ヶ月は妊娠率が上がるとも言われている。同時期から超音波タイミング指導を毎周期受け始める（生理後から通院し、卵胞が18〜20mm になったらタイミングを指示してもらう）。ブライダルチェックの結果が出ていれば、この時点で次の方針（タイミング法継続 or 早期ステップアップ）を医師と確認する。</div>
+        <div class="tags">
+          <span class="tag tag-w">⚠ HSG は生理終了後すぐに予約を入れること</span>
+          <span class="tag tag-i">超音波タイミング指導 開始（毎周期）</span>
+          <span class="tag tag-k">検査結果で問題あれば早期ステップアップも選択肢</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7〜8月（タイミング法継続） -->
+    <div class="tl-row">
+      <div class="tl-mc"><div class="tl-ph">TIMING</div><div class="tl-mo">7〜<br>8月</div></div>
+      <div class="tl-sp"><div class="tl-dot dot-hosp"></div><div class="tl-ln"></div></div>
+      <div class="tl-card reveal">
+        <div class="tl-ph-lbl" style="color:var(--blue-dk)">タイミング法 第2〜3周期</div>
+        <div class="tl-ttl">毎周期クリニックで超音波確認 ＋ タイミング指導を継続</div>
+        <div class="tl-txt">超音波タイミング指導を受けながら、排卵日2日前〜当日にタイミングを合わせる。基礎体温・排卵検査薬・超音波の3つを組み合わせることで確度が上がる。タイミング法は排卵日ピッタリより「2日前からスタート」が精子の到達タイミング的に有効。</div>
+        <div class="tags">
+          <span class="tag tag-i">超音波タイミング指導（毎周期2〜3回通院）</span>
+          <span class="tag tag-o">基礎体温 ＋ 排卵検査薬 ＋ 超音波の3点セット</span>
+          <span class="tag tag-p">漢方（温経湯・補中益気湯）を始める選択肢も</span>
+          <span class="tag">川口市の不妊治療助成制度を確認・申請準備</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 9月（6ヶ月判断） -->
+    <div class="tl-row">
+      <div class="tl-mc"><div class="tl-ph">JUDGE</div><div class="tl-mo">9月<br><span style="font-size:10px;color:var(--ink4)">6ヶ月判断</span></div></div>
+      <div class="tl-sp"><div class="tl-dot dot-step"></div><div class="tl-ln"></div></div>
+      <div class="tl-card reveal">
+        <div class="tl-ph-lbl" style="color:var(--pink-dk)">第4〜6周期目 — ステップアップの判断ポイント</div>
+        <div class="tl-ttl">6周期で妊娠しなければ、ステップアップを医師と相談する</div>
+        <div class="tl-txt">31歳女性・36歳男性の場合、「6ヶ月（6周期）を目安にステップアップを検討する」のが現在の学会の推奨。検査で何らかの問題が見つかっていた場合は6ヶ月を待たず即移行も可。この時点で不妊治療専門クリニックへの転院・初診予約を検討する。専門クリニックは初診待ちが長いため、9月に相談を始めて損はない。</div>
+        <div class="tags">
+          <span class="tag tag-w">⚠ 6周期で妊娠なし → ステップアップを医師と相談</span>
+          <span class="tag tag-k">不妊専門クリニックを予約（初診待ちが長い場合あり）</span>
+          <span class="tag tag-o">川口市不妊治療助成制度の申請完了</span>
+          <span class="tag tag-o">高額療養費制度の手続きを確認</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- 10月〜 -->
+    <div class="tl-row">
+      <div class="tl-mc"><div class="tl-ph">STEP UP</div><div class="tl-mo">10月〜</div></div>
+      <div class="tl-sp"><div class="tl-dot dot-step"></div><div class="tl-ln"></div></div>
+      <div class="tl-card reveal">
+        <div class="tl-ph-lbl" style="color:var(--pink-dk)">PHASE 5 — 高度生殖医療</div>
+        <div class="tl-ttl">人工授精（AIH）→ 体外受精（IVF）へ段階的に移行</div>
+        <div class="tl-txt">まずは人工授精（AIH）を3〜6周期試みる（費用が低く、体への負担も少ない）。AIHで妊娠しない場合や、検査で卵管・精子に問題がある場合は体外受精（IVF）へ移行する。2022年4月からIVF・顕微授精（ICSI）は保険適用（女性43歳未満、採卵回数制限あり）。保険適用で1周期の自己負担は凍結含めて10〜15万円程度になるケースが多い。</div>
+        <div class="detail-cols">
+          <div class="detail-card">
+            <div class="dc-head" style="color:var(--pink-dk)">治療ステップ</div>
+            <div class="dc-items">
+              <div class="dc-item">人工授精（AIH）：1〜6回実施（費用 5,000〜1万円/回）</div>
+              <div class="dc-item">体外受精（IVF）：保険適用で1周期 30〜60万円 → 自己負担 10〜20万円程度</div>
+              <div class="dc-item">顕微授精（ICSI）：精子側に問題がある場合に適応</div>
+              <div class="dc-item">凍結胚移植：採卵・受精後に胚を凍結して次周期に移植</div>
+            </div>
+          </div>
+          <div class="detail-card">
+            <div class="dc-head" style="color:var(--green-dk)">費用補助の確認リスト</div>
+            <div class="dc-items">
+              <div class="dc-item">健康保険適用（IVF・ICSI）— 43歳未満・採卵回数制限あり</div>
+              <div class="dc-item">川口市不妊治療助成制度 — 保険適用外に上乗せ</div>
+              <div class="dc-item">会社の不妊治療支援制度・特別休暇制度</div>
+              <div class="dc-item">高額療養費制度 — 年収合計 1,360万円で上位所得区分（月上限 約25万円）</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</div>
+
+<!-- ② HOSPITAL -->
+<div class="sec" id="s2">
+  <div class="sec-head">
+    <div class="sec-ic ic-blue">🏥</div>
+    <div class="sec-ttl">病院・検査<small>HOSPITAL — いつ・何のために・いくらか</small></div>
+  </div>
+  <div class="hosp-grid">
+    <div class="hc reveal"><div class="hc-badge bg-amber">今〜3月中</div><div class="hc-ttl">ピル中止の相談</div><div class="hc-txt">かかりつけ産婦人科へ。「4月から妊活のためピルを中止したい」と伝え最後のシートの中止タイミングを調整。途中でやめると不正出血の原因になる。</div><div class="hc-cost">通常の受診費用</div></div>
+    <div class="hc reveal"><div class="hc-badge bg-amber">今〜3月中</div><div class="hc-ttl">風疹抗体検査</div><div class="hc-txt">妊娠初期の風疹感染は胎児に重大なリスク（先天性風疹症候群）。抗体価が低い場合はワクチン接種（接種後2ヶ月は避妊が必要）。内科または産婦人科で受診可能。</div><div class="hc-cost">1,000〜3,000円</div></div>
+    <div class="hc reveal"><div class="hc-badge bg-amber">今〜3月中</div><div class="hc-ttl">歯科検診・治療</div><div class="hc-txt">妊娠中は歯科治療に制限がある。歯周病は早産・低体重児リスクと関連しており、妊活前に治療を完了させておくことを強く推奨。</div><div class="hc-cost">保険適用</div></div>
+    <div class="hc reveal"><div class="hc-badge bg-blue">5〜6月（生理3〜5日目）</div><div class="hc-ttl">ブライダルチェック 女性</div><div class="hc-txt">AMH（卵巣予備能）・FSH・LH・E2 ホルモン検査・感染症・子宮頸がん検診・甲状腺（TSH）。月経3〜5日目がホルモン測定の最適タイミング。事前予約必須。</div><div class="hc-cost">15,000〜50,000円</div></div>
+    <div class="hc reveal"><div class="hc-badge bg-blue">5〜6月（いつでも可）</div><div class="hc-ttl">ブライダルチェック 男性</div><div class="hc-txt">精液検査（精子数・運動率・奇形率）・感染症検査。泌尿器科または産婦人科クリニック。禁欲2〜3日後が推奨。予約不要のクリニックも多い。</div><div class="hc-cost">10,000〜30,000円</div></div>
+    <div class="hc reveal"><div class="hc-badge bg-blue">生理後〜毎周期</div><div class="hc-ttl">超音波タイミング指導</div><div class="hc-txt">卵胞の大きさを超音波で確認し、排卵日を正確に把握してタイミングを指導。自己判断より確実で妊娠率も高い。1周期2〜3回の受診が目安。</div><div class="hc-cost">2,000〜5,000円 / 回</div></div>
+    <div class="hc reveal"><div class="hc-badge bg-blue">生理後5〜10日目（一度）</div><div class="hc-ttl">卵管造影検査（HSG）</div><div class="hc-txt">卵管の詰まりや形状を確認。検査後3〜6ヶ月は妊娠率が上がるとも言われる「通気効果」がある。月経終了後すぐに予約を入れること。</div><div class="hc-cost">10,000〜20,000円</div></div>
+    <div class="hc reveal"><div class="hc-badge bg-pink">10月〜（必要なら）</div><div class="hc-ttl">不妊治療専門クリニック</div><div class="hc-txt">人工授精（AIH）や体外受精（IVF）へ移行。川口市内の不妊治療対応クリニックに早めに相談。保険適用の範囲・回数を事前に確認しておく。</div><div class="hc-cost">AIH 5,000〜1万 ／ IVF 30〜60万円</div></div>
+    <div class="hc reveal"><div class="hc-badge bg-pink">必要に応じて</div><div class="hc-ttl">男性不妊専門外来</div><div class="hc-txt">精液検査で精子数・運動率が基準値を下回った場合、泌尿器科専門医（男性不妊外来）を受診。精索静脈瘤など治療で改善するケースもある。</div><div class="hc-cost">初診 3,000〜5,000円〜</div></div>
+  </div>
+</div>
+
+<!-- ③ CYCLE -->
+<div class="sec" id="s3">
+  <div class="sec-head">
+    <div class="sec-ic ic-pink">🌸</div>
+    <div class="sec-ttl">排卵日の調べ方<small>OVULATION — タイミングの合わせ方</small></div>
+  </div>
+  <div class="cycle-box reveal">
+    <div class="legend">
+      <div class="lg"><div class="ld" style="background:var(--pink-lt);border:1px solid var(--pink-bd)"></div>生理期（1〜5日目）</div>
+      <div class="lg"><div class="ld" style="background:var(--blue-lt);border:1px solid var(--blue-bd)"></div>妊娠しやすい期間（11〜13日目）</div>
+      <div class="lg"><div class="ld" style="background:var(--pink)"></div>排卵日（約14日目）</div>
+      <div class="lg"><div class="ld" style="background:var(--bg);border:1px solid var(--border2)"></div>通常日</div>
+    </div>
+    <div class="cgrid" id="cgrid"></div>
+    <div class="timing-note">
+      <strong>ベストタイミング：</strong>排卵日の2日前〜排卵日当日。精子は子宮内で2〜3日生きられるため、少し早めから始めるのが効果的。毎日ではなく1日おきの方が精子の質が保たれるとも言われています。
+    </div>
+    <div class="method-grid">
+      <div class="mc reveal">
+        <div class="mc-head"><div class="mc-name">① 基礎体温法（BBT）</div><div class="mc-cost tag-o">無料</div></div>
+        <div class="mc-txt">毎朝起床前（起き上がる前）に舌下で計測。排卵後に0.2〜0.3℃上昇。ピル中止直後から始めると周期把握に役立つ。翌日以降に排卵を確認するため「予測」には限界あり。</div>
+      </div>
+      <div class="mc reveal">
+        <div class="mc-head"><div class="mc-name">② 排卵検査薬（LH）</div><div class="mc-cost tag-i">〜5,000円/月</div></div>
+        <div class="mc-txt">尿中LHの急増を検出。陽性が出た日〜翌日が排卵のタイミング。基礎体温で周期が見えてきた2〜3ヶ月目から本格活用を推奨（1本200〜400円、薬局で購入可）。</div>
+      </div>
+      <div class="mc reveal">
+        <div class="mc-head"><div class="mc-name">③ クリニック超音波</div><div class="mc-cost tag-w">〜5,000円/回</div></div>
+        <div class="mc-txt">卵胞サイズを直接確認。20mm前後で排卵が近い。最も正確な方法で排卵の有無も確認できる。タイミング指導と組み合わせることで妊娠率が上がる。</div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ④ COST -->
+<div class="sec" id="s4">
+  <div class="sec-head">
+    <div class="sec-ic ic-green">💰</div>
+    <div class="sec-ttl">費用の目安<small>COST — ステージ別の費用感</small></div>
+  </div>
+  <div class="cost-grid">
+    <div class="cc reveal">
+      <div class="cc-head" style="color:var(--green-dk)">準備段階<span>今〜4月</span></div>
+      <div class="cc-rows">
+        <div class="cr"><span class="cr-lbl">葉酸サプリ（女性）</span><span class="cr-val">1,500〜3,000円/月</span></div>
+        <div class="cr"><span class="cr-lbl">亜鉛・CoQ10（男性）</span><span class="cr-val">2,000〜5,000円/月</span></div>
+        <div class="cr"><span class="cr-lbl">婦人体温計</span><span class="cr-val">2,000〜5,000円</span></div>
+        <div class="cr"><span class="cr-lbl">排卵検査薬（月10〜14本）</span><span class="cr-val">3,000〜5,000円/月</span></div>
+        <div class="cr"><span class="cr-lbl">風疹抗体検査・ワクチン</span><span class="cr-val">0〜10,000円</span></div>
+        <div class="cr"><span class="cr-lbl">歯科治療</span><span class="cr-val">保険適用範囲</span></div>
+      </div>
+    </div>
+    <div class="cc reveal">
+      <div class="cc-head" style="color:var(--blue-dk)">検査・クリニック段階<span>5〜9月</span></div>
+      <div class="cc-rows">
+        <div class="cr"><span class="cr-lbl">ブライダルチェック（女性）</span><span class="cr-val">1.5〜5万円</span></div>
+        <div class="cr"><span class="cr-lbl">ブライダルチェック（男性）</span><span class="cr-val">1〜3万円</span></div>
+        <div class="cr"><span class="cr-lbl">超音波タイミング法</span><span class="cr-val">2,000〜5,000円/回</span></div>
+        <div class="cr"><span class="cr-lbl">卵管造影検査（HSG）</span><span class="cr-val">1〜2万円</span></div>
+        <div class="cr"><span class="cr-lbl">男性不妊外来（必要なら）</span><span class="cr-val">3,000〜1万円〜</span></div>
+      </div>
+    </div>
+    <div class="cc reveal">
+      <div class="cc-head" style="color:var(--pink-dk)">高度生殖医療<span>10月〜（必要なら）</span></div>
+      <div class="cc-rows">
+        <div class="cr"><span class="cr-lbl">人工授精（AIH）</span><span class="cr-val">5,000〜1万円/回</span></div>
+        <div class="cr"><span class="cr-lbl">体外受精（IVF）</span><span class="cr-val">30〜60万円/周期</span></div>
+        <div class="cr"><span class="cr-lbl">顕微授精（ICSI）</span><span class="cr-val">40〜80万円/周期</span></div>
+        <div class="cr"><span class="cr-lbl">凍結胚保存</span><span class="cr-val">5〜10万円/年</span></div>
+      </div>
+    </div>
+  </div>
+  <div class="cost-total">
+    <div class="ct-lbl">4月〜9月の目安合計<small>タイミング法＋ブライダルチェック（検査のみ）</small></div>
+    <div class="ct-num" id="ccnt">10〜15<span>万円</span></div>
+  </div>
+  <div class="subsidy-box">
+    <strong>保険適用：</strong>2022年4月より体外受精・顕微授精も健康保険適用（女性43歳未満・採卵回数に制限あり）。<br>
+    <strong>川口市助成：</strong>川口市独自の不妊治療助成制度あり。保険適用外治療に上乗せ補助。治療開始前に川口市保健センターへ確認を。<br>
+    <strong>会社制度：</strong>不妊治療支援制度・特別休暇・時短勤務制度がある会社も増加。2人それぞれの会社で就業規則を確認する。<br>
+    <strong>高額療養費：</strong>年収合計約1,360万円の場合は上位所得区分（月の自己負担上限 約25万円）。
+  </div>
+</div>
+
+<!-- ⑤ LIFESTYLE (NEW) -->
+<div class="sec" id="s5">
+  <div class="sec-head">
+    <div class="sec-ic ic-green">🌿</div>
+    <div class="sec-ttl">生活習慣の改善<small>LIFESTYLE — 妊活中の身体づくり</small></div>
+  </div>
+  <div class="ls-grid">
+    <div class="ls-card reveal">
+      <div class="ls-head" style="color:var(--pink-dk)">👩 女性の生活改善</div>
+      <div class="ls-body">
+        <div class="ls-item"><div class="ls-dot ls-dot-g"></div><div><em>葉酸 400μg/日</em>（妊娠前〜妊娠12週まで継続）神経管閉鎖障害を約70%予防</div></div>
+        <div class="ls-item"><div class="ls-dot ls-dot-g"></div><div><em>鉄分</em>（推奨 10.5mg/日）・ビタミンD（日光浴または 1,000〜2,000IU）</div></div>
+        <div class="ls-item"><div class="ls-dot ls-dot-g"></div><div><em>BMI 18.5〜24 の維持</em>（低体重・肥満ともに排卵障害・流産リスク増）</div></div>
+        <div class="ls-item"><div class="ls-dot ls-dot-g"></div><div><em>軽〜中程度の運動</em>：ウォーキング・ヨガ・水泳（激しすぎる運動は排卵抑制の可能性）</div></div>
+        <div class="ls-item"><div class="ls-dot ls-dot-a"></div><div><em>アルコール</em>：妊活中は飲まないのが理想。飲む場合は週1〜2杯まで</div></div>
+        <div class="ls-item"><div class="ls-dot ls-dot-r"></div><div><em>カフェイン</em>：1日200mg以下（コーヒー約2杯相当）に抑える</div></div>
+        <div class="ls-item"><div class="ls-dot ls-dot-r"></div><div><em>喫煙</em>：卵巣機能低下・流産リスク大幅上昇。今すぐ完全禁煙</div></div>
+        <div class="ls-item"><div class="ls-dot ls-dot-b"></div><div><em>睡眠</em>：7〜8時間を確保。就寝前のスマホを避けてホルモン分泌を整える</div></div>
+      </div>
+    </div>
+    <div class="ls-card reveal">
+      <div class="ls-head" style="color:var(--blue-dk)">👨 男性の生活改善</div>
+      <div class="ls-body">
+        <div class="ls-item"><div class="ls-dot ls-dot-g"></div><div><em>亜鉛 15〜30mg/日</em>：精子形成・テストステロン産生に必須。牡蠣・牛肉・ナッツにも含まれる</div></div>
+        <div class="ls-item"><div class="ls-dot ls-dot-g"></div><div><em>CoQ10 200mg/日</em>：精子の運動エネルギー（ATP）産生をサポート</div></div>
+        <div class="ls-item"><div class="ls-dot ls-dot-g"></div><div><em>ビタミンC・E・セレン</em>：精子の酸化ストレスを防ぐ抗酸化サプリ</div></div>
+        <div class="ls-item"><div class="ls-dot ls-dot-a"></div><div><em>アルコール</em>：週3日以内・1日2杯以内。精子の運動率・DNA 損傷に直結</div></div>
+        <div class="ls-item"><div class="ls-dot ls-dot-r"></div><div><em>喫煙</em>：精子 DNA 損傷・運動率低下の直接原因。今すぐ完全禁煙</div></div>
+        <div class="ls-item"><div class="ls-dot ls-dot-r"></div><div><em>陰嚢の過熱を避ける</em>：ノートPC を膝上に長時間使用しない・サウナは週1回以内</div></div>
+        <div class="ls-item"><div class="ls-dot ls-dot-r"></div><div><em>スマホをポケット不可</em>：電磁波が精子の運動率を下げるという報告あり</div></div>
+        <div class="ls-item"><div class="ls-dot ls-dot-b"></div><div><em>睡眠・ストレス管理</em>：睡眠不足はテストステロン低下に直結。7〜8時間を確保</div></div>
+      </div>
+    </div>
+    <div class="ls-card reveal">
+      <div class="ls-head" style="color:var(--green-dk)">👫 2人でやること</div>
+      <div class="ls-body">
+        <div class="ls-item"><div class="ls-dot ls-dot-g"></div><div><em>完全禁煙</em>：受動喫煙も含め2人の環境からタバコをなくす</div></div>
+        <div class="ls-item"><div class="ls-dot ls-dot-g"></div><div><em>風疹抗体検査</em>：2人とも今月中に受診。不足なら妊活前にワクチン接種</div></div>
+        <div class="ls-item"><div class="ls-dot ls-dot-g"></div><div><em>歯科検診・治療の完了</em>：妊娠中は制限が多いため今のうちに</div></div>
+        <div class="ls-item"><div class="ls-dot ls-dot-g"></div><div><em>睡眠スケジュール統一</em>：タイミング法では2人のリズムを合わせることが重要</div></div>
+        <div class="ls-item"><div class="ls-dot ls-dot-a"></div><div><em>会社の不妊治療制度を確認</em>：2人それぞれが人事部へ相談・就業規則を確認</div></div>
+        <div class="ls-item"><div class="ls-dot ls-dot-b"></div><div><em>ストレスマネジメント</em>：コルチゾール過多は排卵・精子形成を阻害。夫婦でのコミュニケーションが重要</div></div>
+        <div class="ls-item"><div class="ls-dot ls-dot-b"></div><div><em>医療費積立</em>：クリニック代・検査費用として月2〜3万円を先取り貯蓄</div></div>
+      </div>
+    </div>
+    <div class="ls-card reveal">
+      <div class="ls-head" style="color:var(--purple-dk)">💊 サプリメント まとめ</div>
+      <div class="ls-body">
+        <div class="ls-item"><div class="ls-dot ls-dot-g"></div><div>👩 <em>葉酸（モノグルタミン酸型）400μg</em>：神経管閉鎖障害予防、今すぐ開始</div></div>
+        <div class="ls-item"><div class="ls-dot ls-dot-g"></div><div>👩 <em>鉄分 10〜15mg</em>：月経量が多い人は特に重要</div></div>
+        <div class="ls-item"><div class="ls-dot ls-dot-g"></div><div>👩 <em>ビタミンD 1,000〜2,000IU</em>：着床率・妊娠継続に関与</div></div>
+        <div class="ls-item"><div class="ls-dot ls-dot-b"></div><div>👨 <em>亜鉛 15〜30mg</em>：精子形成・テストステロン産生</div></div>
+        <div class="ls-item"><div class="ls-dot ls-dot-b"></div><div>👨 <em>CoQ10 200mg</em>：精子運動率向上（還元型がより効果的）</div></div>
+        <div class="ls-item"><div class="ls-dot ls-dot-b"></div><div>👨 <em>ビタミンC 500〜1,000mg ／ E 400IU</em>：抗酸化・DNA損傷防止</div></div>
+        <div class="ls-item"><div class="ls-dot ls-dot-a"></div><div>🌿 <em>漢方</em>：温経湯（女性）・補中益気湯（男性）は産婦人科・漢方外来で相談</div></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ⑥ CHECKLIST -->
+<div class="sec" id="s6">
+  <div class="sec-head">
+    <div class="sec-ic ic-purple">✅</div>
+    <div class="sec-ttl">チェックリスト<small>CHECKLIST — タップして完了チェック（リロードしても保存）</small></div>
+  </div>
+  <div id="cprog">
+    <span id="cprog-txt">0 / 18 完了</span>
+    <div id="cbar-wrap"><div id="cbar"></div></div>
+  </div>
+  <div class="cl-grid">
+    <!-- 今〜3月 -->
+    <div class="cl-grp reveal">
+      <div class="cl-hd" style="color:var(--amber-dk)">⏰ 今すぐ〜3月中</div>
+      <div class="ci" data-id="c1" onclick="toggleCheck(this)"><div class="cb"><svg class="ck" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1.5 5L4 7.5L8.5 2.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg></div><div><div class="ct">ピル中止を医師に相談する</div><div class="cw cw-f">👩 女性（最後のシートを飲み切ってから）</div></div></div>
+      <div class="ci" data-id="c2" onclick="toggleCheck(this)"><div class="cb"><svg class="ck" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1.5 5L4 7.5L8.5 2.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg></div><div><div class="ct">葉酸サプリ 400μg/日 を今日から開始</div><div class="cw cw-f">👩 女性（妊娠前から飲み始めが理想）</div></div></div>
+      <div class="ci" data-id="c3" onclick="toggleCheck(this)"><div class="cb"><svg class="ck" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1.5 5L4 7.5L8.5 2.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg></div><div><div class="ct">亜鉛・CoQ10 サプリを今日から開始</div><div class="cw cw-m">👨 男性</div></div></div>
+      <div class="ci" data-id="c4" onclick="toggleCheck(this)"><div class="cb"><svg class="ck" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1.5 5L4 7.5L8.5 2.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg></div><div><div class="ct">婦人体温計を購入・明日から記録開始</div><div class="cw cw-f">👩 女性</div></div></div>
+      <div class="ci" data-id="c5" onclick="toggleCheck(this)"><div class="cb"><svg class="ck" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1.5 5L4 7.5L8.5 2.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg></div><div><div class="ct">風疹抗体検査を2人とも受ける</div><div class="cw cw-b">👫 2人とも</div></div></div>
+      <div class="ci" data-id="c6" onclick="toggleCheck(this)"><div class="cb"><svg class="ck" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1.5 5L4 7.5L8.5 2.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg></div><div><div class="ct">歯科検診・治療を受ける</div><div class="cw cw-b">👫 2人とも（妊娠中は制限あり）</div></div></div>
+      <div class="ci" data-id="c7" onclick="toggleCheck(this)"><div class="cb"><svg class="ck" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1.5 5L4 7.5L8.5 2.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg></div><div><div class="ct">産婦人科をリサーチ・候補を決める</div><div class="cw cw-b">👫 2人で相談</div></div></div>
+      <div class="ci" data-id="c8" onclick="toggleCheck(this)"><div class="cb"><svg class="ck" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1.5 5L4 7.5L8.5 2.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg></div><div><div class="ct">会社の不妊治療支援制度を確認</div><div class="cw cw-b">👫 2人それぞれ</div></div></div>
+    </div>
+    <!-- 4〜6月 -->
+    <div class="cl-grp reveal">
+      <div class="cl-hd" style="color:var(--blue-dk)">🌱 4〜6月（妊活スタート後）</div>
+      <div class="ci" data-id="c9" onclick="toggleCheck(this)"><div class="cb"><svg class="ck" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1.5 5L4 7.5L8.5 2.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg></div><div><div class="ct">毎朝起床前に基礎体温を計測・記録</div><div class="cw cw-f">👩 女性（起き上がる前に舌下で）</div></div></div>
+      <div class="ci" data-id="c10" onclick="toggleCheck(this)"><div class="cb"><svg class="ck" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1.5 5L4 7.5L8.5 2.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg></div><div><div class="ct">排卵検査薬を購入して使い始める</div><div class="cw cw-f">👩 女性（2周期目以降から本格活用）</div></div></div>
+      <div class="ci" data-id="c11" onclick="toggleCheck(this)"><div class="cb"><svg class="ck" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1.5 5L4 7.5L8.5 2.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg></div><div><div class="ct">ブライダルチェックを受ける（生理3〜5日目）</div><div class="cw cw-f">👩 女性：AMH・ホルモン・感染症・甲状腺</div></div></div>
+      <div class="ci" data-id="c12" onclick="toggleCheck(this)"><div class="cb"><svg class="ck" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1.5 5L4 7.5L8.5 2.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg></div><div><div class="ct">精液検査を受ける（禁欲2〜3日後）</div><div class="cw cw-m">👨 男性（泌尿器科または産婦人科）</div></div></div>
+      <div class="ci" data-id="c13" onclick="toggleCheck(this)"><div class="cb"><svg class="ck" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1.5 5L4 7.5L8.5 2.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg></div><div><div class="ct">クリニックで超音波タイミング指導を開始</div><div class="cw cw-f">👩 女性（毎周期継続）</div></div></div>
+    </div>
+    <!-- 6〜9月 -->
+    <div class="cl-grp reveal">
+      <div class="cl-hd" style="color:var(--pink-dk)">🏁 6〜9月（ステップアップ準備）</div>
+      <div class="ci" data-id="c14" onclick="toggleCheck(this)"><div class="cb"><svg class="ck" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1.5 5L4 7.5L8.5 2.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg></div><div><div class="ct">卵管造影検査（HSG）を受ける</div><div class="cw cw-f">👩 女性（生理終了後5〜10日目）</div></div></div>
+      <div class="ci" data-id="c15" onclick="toggleCheck(this)"><div class="cb"><svg class="ck" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1.5 5L4 7.5L8.5 2.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg></div><div><div class="ct">川口市の不妊治療助成制度を確認・申請</div><div class="cw cw-b">👫 治療開始前に必ず確認</div></div></div>
+      <div class="ci" data-id="c16" onclick="toggleCheck(this)"><div class="cb"><svg class="ck" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1.5 5L4 7.5L8.5 2.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg></div><div><div class="ct">高額療養費制度の手続きを確認</div><div class="cw cw-b">👫 2人とも（各自の健康保険組合へ）</div></div></div>
+      <div class="ci" data-id="c17" onclick="toggleCheck(this)"><div class="cb"><svg class="ck" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1.5 5L4 7.5L8.5 2.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg></div><div><div class="ct">6ヶ月後、人工授精・IVFを医師と相談</div><div class="cw cw-b">👫 検査結果次第で早期移行も</div></div></div>
+      <div class="ci" data-id="c18" onclick="toggleCheck(this)"><div class="cb"><svg class="ck" width="10" height="10" viewBox="0 0 10 10" fill="none"><path d="M1.5 5L4 7.5L8.5 2.5" stroke="white" stroke-width="1.5" stroke-linecap="round"/></svg></div><div><div class="ct">不妊治療専門クリニックをリサーチ</div><div class="cw cw-b">👫 川口市内・近隣クリニックを調べておく</div></div></div>
+    </div>
+  </div>
+</div>
+
+<div class="footer">
+  このガイドは一般的な情報を基に作成されています。治療方針・受診タイミングは必ず担当医師にご相談ください。<br>
+  費用は目安であり、クリニックや保険適用状況によって異なります。川口市の助成制度は変更される場合があります。作成日：2026年3月
+</div>
+
+</div><!-- /page -->
+<div id="tip"></div>
+
+<script>
+var TOTAL=18;
+// util
+function eq(t){return 1-Math.pow(1-t,4)}
+
+// progress bar
+(function(){var b=document.getElementById('pbar'),t=false;window.addEventListener('scroll',function(){if(!t){requestAnimationFrame(function(){var h=document.body.scrollHeight-window.innerHeight;b.style.width=(h>0?window.scrollY/h*100:0)+'%';t=false});t=true}},{passive:true})})();
+
+// nav
+(function(){var bs=document.querySelectorAll('.nb');bs.forEach(function(b){b.addEventListener('click',function(){var el=document.getElementById(this.dataset.t);if(el)el.scrollIntoView({behavior:'smooth',block:'start'})})});var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var id=e.target.id;bs.forEach(function(b){b.classList.toggle('on',b.dataset.t===id)})}})},{threshold:0.2});['s1','s2','s3','s4','s5','s6'].forEach(function(id){var el=document.getElementById(id);if(el)o.observe(el)})})();
+
+// reveal
+(function(){document.querySelectorAll('.hosp-grid,.cost-grid,.cl-grid,.ls-grid,.method-grid').forEach(function(g){g.querySelectorAll('.reveal').forEach(function(el,i){el.style.setProperty('--k',i)})});var o=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('vis');o.unobserve(e.target)}})},{threshold:0.07});document.querySelectorAll('.reveal').forEach(function(el){o.observe(el)})})();
+
+// cycle grid + tooltip
+(function(){var g=document.getElementById('cgrid'),tip=document.getElementById('tip');
+var tips={1:'生理1日目',3:'生理3日目 — ホルモン検査の好適日',5:'生理5日目 — 生理期終わり',11:'妊娠しやすい期間 — 精子の準備を',12:'精子が子宮内に待機中',13:'排卵直前！ ベストタイミング',14:'排卵日 — 卵子は12〜24時間しか生存しない',15:'排卵直後 — 黄体期スタート',28:'生理前日 — 次の周期へ'};
+var lbl={1:'生理',12:'排卵前',14:'排卵'};
+for(var d=1;d<=28;d++){var el=document.createElement('div');var c='cd ';if(d<=5)c+='dm';else if(d>=11&&d<=13)c+='df';else if(d===14)c+='do';else c+='dn';el.className=c;el.innerHTML='<span class="cd-n">'+d+'</span><span class="cd-l">'+(lbl[d]||'')+'</span>';if(tips[d])el.dataset.tip=tips[d];g.appendChild(el)}
+function show(e,t){tip.textContent=t;tip.style.opacity='1';mv(e)}
+function mv(e){var x=(e.clientX||(e.touches&&e.touches[0]&&e.touches[0].clientX)||0)+12;var y=(e.clientY||(e.touches&&e.touches[0]&&e.touches[0].clientY)||0)-28;tip.style.left=x+'px';tip.style.top=y+'px'}
+function hide(){tip.style.opacity='0'}
+g.addEventListener('mouseover',function(e){var c=e.target.closest&&e.target.closest('[data-tip]');c?show(e,c.dataset.tip):hide()});
+g.addEventListener('mousemove',function(e){if(tip.style.opacity==='1')mv(e)});
+g.addEventListener('mouseleave',hide);
+g.addEventListener('touchstart',function(e){var c=e.target.closest&&e.target.closest('[data-tip]');c?show(e,c.dataset.tip):hide()},{passive:true});
+document.addEventListener('touchstart',function(e){if(!e.target.closest||!e.target.closest('#cgrid'))hide()},{passive:true})})();
+
+// cost counter
+(function(){var el=document.getElementById('ccnt'),vs=document.querySelectorAll('.cr-val'),fired=false;
+var o=new IntersectionObserver(function(es){if(es[0].isIntersecting&&!fired){fired=true;o.disconnect();var s=Date.now(),dur=1100;(function tick(){var t=Math.min((Date.now()-s)/dur,1),e=eq(t);el.innerHTML=Math.round(10*e)+'〜'+Math.round(15*e)+'<span>万円</span>';if(t<1)requestAnimationFrame(tick);else el.innerHTML='10〜15<span>万円</span>'})();setTimeout(function(){vs.forEach(function(v,i){setTimeout(function(){v.classList.add('shimmer')},i*45)})},350)}},{threshold:0.3});if(el)o.observe(el)})();
+
+// checklist
+function upd(){var done=document.querySelectorAll('.cb.done').length,p=document.getElementById('cprog');document.getElementById('cprog-txt').textContent=done+' / '+TOTAL+' 完了';document.getElementById('cbar').style.width=(done/TOTAL*100)+'%';if(done===TOTAL){p.classList.add('done');document.getElementById('cprog-txt').textContent='全項目 完了！ 🎉'}else p.classList.remove('done')}
+function restore(){document.querySelectorAll('.ci[data-id]').forEach(function(item){if(localStorage.getItem('nk_'+item.dataset.id)==='1'){item.querySelector('.cb').classList.add('done');item.querySelector('.ct').classList.add('done')}});upd()}
+function toggleCheck(el){var b=el.querySelector('.cb'),t=el.querySelector('.ct');b.classList.toggle('done');t.classList.toggle('done');if(el.dataset.id)localStorage.setItem('nk_'+el.dataset.id,b.classList.contains('done')?'1':'0');upd()}
+document.addEventListener('DOMContentLoaded',restore);
+</script>
+</body>
+</html>
